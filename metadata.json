@@ -1,0 +1,5 @@
+{
+  "name": "BeastMode Thumbnail Gen",
+  "description": "Generate viral, MrBeast-style YouTube thumbnails using Gemini 3 Pro Image models based on your text and uploaded photos.",
+  "requestFramePermissions": []
+}
